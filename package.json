@@ -1,0 +1,19 @@
+{
+  "name": "sales-data-machine-test",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Petpooja sales synchronization into SQLite with a React dashboard",
+  "engines": {
+  "node": ">=22.17.1"
+},
+"scripts": {
+  "sync": "node --env-file-if-exists=.env server/scripts/sync-sales.js",
+  "start": "node --env-file-if-exists=.env server/server.js",
+  "dev": "vite --config client/vite.config.js",
+  "build": "vite build --config client/vite.config.js",
+  "test": "node --test"
+},
+  "dependencies": {"express": "^5.1.0", "react": "^19.1.0", "react-dom": "^19.1.0"},
+  "devDependencies": {"vite": "^7.0.0", "@vitejs/plugin-react": "^5.0.0"}
+}
